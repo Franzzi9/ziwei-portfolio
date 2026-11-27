@@ -1,0 +1,1 @@
+Noto Serif SC, weight 500. Google Fonts subset for the homepage headings. Licensed under SIL Open Font License 1.1; see OFL.txt. Downloaded 2026-11-07. Source: https://fonts.google.com/noto/specimen/Noto+Serif+SC

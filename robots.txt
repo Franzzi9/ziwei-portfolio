@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://franzzi9.github.io/ziwei-portfolio//sitemap.xml
